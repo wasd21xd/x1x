@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&display=swap');
+.header {
+    width: 100%;
+    background-color: black;
+    position: relative;
+    overflow: hidden;
+}
+
+.img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: spin 200s linear infinite;
+    transform-origin: center;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.header__text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    z-index: 1;
+}
+
+@keyframes fadeInGlow {
+    0% {
+        opacity: 0;
+        text-shadow: none;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        text-shadow: 0 0 20px rgba(255,255,255,0.8);
+        transform: translateY(0);
+    }
+}
